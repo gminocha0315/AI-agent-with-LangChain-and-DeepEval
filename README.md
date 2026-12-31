@@ -1,8 +1,7 @@
 # AI agent with LangChain and DeepEval
 
 A small customer-support agent that looks up orders, and a test that has a second AI model grade its replies. Claude writes the replies and GPT-4o judges them.
-
-This is a TypeScript port of a Python demo. All orders and policies are made-up sample data.
+ All orders and policies are made-up sample data.
 
 ![Architecture: one test drives one agent, and both agents share Claude and the same tools](images/1-architecture.png)
 

@@ -3,7 +3,7 @@
 A small customer-support agent that looks up orders, and a test that has a second AI model grade its replies. Claude writes the replies and GPT-4o judges them.
  All orders and policies are made-up sample data.
 
-![Architecture: one test drives one agent, and both agents share Claude and the same tools](images/1-architecture.png)
+<img src="images/1-architecture-poster.gif" width="640" alt="Testing an AI agent: the plain agent, the instrumented agent, and GPT-4o as the judge, which scored the reply 0.70 against a pass mark of 0.70">
 
 ## What is in here
 
@@ -50,4 +50,4 @@ A score of 0.7 or higher passes. Scores vary between runs, so one just below 0.7
 
 ## How the agent answers a question
 
-![Agent flow: Claude asks for the tool and LangChain runs it](images/2-agent-flow.png)
+<img src="images/2-agent-flow-poster.gif" width="640" alt="From question to reply: Claude picks a tool, LangChain runs it, Claude reads the result and replies">
